@@ -1,5 +1,0 @@
-The question is: `{{ question }}`
-Answer using this sectioned context. Do not use information outside the context.
-
-Context:
-`{{ context }}`
